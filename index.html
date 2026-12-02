@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KIMINOU KNOX — Author · Athlete · Builder</title>
+<meta name="description" content="Kiminou Knox — author of ten books, basketball player, founder of AAFC, host of the KimYaps podcast. Built, not given.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>
+.bg-wash,.preloader,.cursor-dot,.cursor-ring,.hero-canvas,.sound-toggle,.mode-switch{display:none}
+section[data-theme="ink"],footer[data-theme="ink"]{background:#101400;color:#F2EFE6}
+</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- scroll-choreographed background wash -->
+<div class="bg-wash" aria-hidden="true"></div>
+
+<!-- PRELOADER (only activates with JS) -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <p class="preloader-line"><span id="loadType"></span><span class="preloader-caret" aria-hidden="true"></span></p>
+    <div class="preloader-bar"><span id="loadBar"></span></div>
+  </div>
+</div>
+
+<!-- CURSOR -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"><span class="cursor-label" aria-hidden="true"></span></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#hero">KIMINOU KNOX <span>©</span></a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#books">Books</a>
+    <a href="#kimyaps">KimYaps</a>
+    <a href="#work">Work</a>
+    <a href="#socials">Find me</a>
+  </nav>
+  <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="Toggle ambient sound" title="Ambient sound">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="st-waves" d="M16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  </button>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+    <span class="menu-btn-label">MENU</span>
+    <span class="menu-btn-lines"><span></span><span></span></span>
+  </button>
+</header>
+
+<!-- FULLSCREEN MENU -->
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-links" aria-label="Menu">
+    <a href="#hero"><span class="menu-index">01</span><span class="menu-text">Home</span></a>
+    <a href="#manifesto"><span class="menu-index">02</span><span class="menu-text">Manifesto</span></a>
+    <a href="#fork"><span class="menu-index">03</span><span class="menu-text">Court / Craft</span></a>
+    <a href="#books"><span class="menu-index">04</span><span class="menu-text">The Books</span></a>
+    <a href="#reel"><span class="menu-index">05</span><span class="menu-text">Reel</span></a>
+    <a href="#kimyaps"><span class="menu-index">06</span><span class="menu-text">KimYaps</span></a>
+    <a href="#work"><span class="menu-index">07</span><span class="menu-text">Work with me</span></a>
+    <a href="lab.html"><span class="menu-index">08</span><span class="menu-text">The Lab</span></a>
+  </nav>
+  <div class="menu-foot">
+    <span>CONCORD, CA — NEW ORLEANS, LA</span>
+    <a href="mailto:knoxkiminou1@gmail.com">knoxkiminou1@gmail.com</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ============ 1. HERO ============ -->
+  <section class="hero" id="hero" data-theme="cream">
+    <div class="hero-inner">
+      <p class="eyebrow reveal-line">AUTHOR&nbsp;&nbsp;·&nbsp;&nbsp;ATHLETE&nbsp;&nbsp;·&nbsp;&nbsp;BUILDER</p>
+    </div>
+    <div class="face-stage" id="faceStage" data-cursor="TOUCH">
+      <canvas id="faceCanvas" role="img" aria-label="Chest-up pixel portrait of Kiminou Knox, built live from thousands of particles"></canvas>
+      <img class="face-still" id="faceStill" src="assets/lab/avatar-bust.png" alt="Chest-up pixel portrait of Kiminou Knox" hidden>
+      <noscript><img class="face-still" src="assets/lab/avatar-bust.png" alt="Chest-up pixel portrait of Kiminou Knox"></noscript>
+    </div>
+    <h1 class="hero-title hero-title--under">
+      <span class="hero-line hero-kiminou" data-split>KIMINOU</span>
+      <span class="hero-line hero-knox"><em data-split>Knox</em>
+        <svg class="scribble scribble-hero" viewBox="0 0 220 60" aria-hidden="true"><path d="M8 44 C 60 8, 120 8, 212 38 M 30 50 C 90 30, 150 26, 200 44" fill="none" stroke="#B98A00" stroke-width="7" stroke-linecap="round"/></svg>
+      </span>
+    </h1>
+    <div class="hero-card">
+      <img class="hero-card-img" src="assets/kiminou-portrait.jpg" alt="">
+      <div>
+        <p class="hero-card-name">KIMINOU KNOX</p>
+        <p class="hero-card-sub">Ygnacio Valley High School · Class of 2025<br>Concord, California</p>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#manifesto" aria-label="Scroll to manifesto">
+      <span>SCROLL</span>
+      <span class="scroll-cue-line"></span>
+    </a>
+    <button class="face-replay" id="faceReplay" type="button" hidden>↻ replay the intro</button>
+  </section>
+
+  <!-- ============ 2. MANIFESTO ============ -->
+  <section class="manifesto" id="manifesto" data-theme="cream">
+    <div class="wrap">
+      <p class="eyebrow">THE MANIFESTO</p>
+      <h2 class="manifesto-text" data-words>
+        FAITH FIRST. I BUILD WORLDS — ON THE <em>court</em>, ON THE <em>page</em>, IN <em>business</em>. NOTHING GIVEN. EVERYTHING EARNED.
+      </h2>
+      <div class="manifesto-media">
+        <figure data-speed="-0.06"><img src="assets/training-dark.jpg" alt="Athlete training in a dark gym" loading="lazy" decoding="async"><figcaption>5AM WORK</figcaption></figure>
+        <figure data-speed="0.08"><img src="assets/book-pages.jpg" alt="Open book pages in soft light" loading="lazy" decoding="async"><figcaption>LATE-NIGHT PAGES</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ticker -->
+  <div class="ticker" data-theme="ink" aria-hidden="true">
+    <div class="ticker-track">
+      <span>AUTHOR — ATHLETE — BUILDER — PODCASTER — AUTHOR — ATHLETE — BUILDER — PODCASTER —&nbsp;</span>
+      <span>AUTHOR — ATHLETE — BUILDER — PODCASTER — AUTHOR — ATHLETE — BUILDER — PODCASTER —&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ============ 3. SCRAPBOOK ============ -->
+  <section class="scrapbook" id="scrapbook" data-theme="ink">
+    <div class="wrap">
+      <p class="eyebrow light">THE SCRAPBOOK</p>
+      <h2 class="section-title light" data-split>PROOF OF <em>WORK</em></h2>
+      <div class="collage">
+        <figure class="c1" data-speed="-0.05" data-hero="1">
+          <img src="assets/img/arena-3.jpg" alt="Basketball arena interior glowing before a game" loading="lazy" decoding="async">
+          <figcaption>WHERE IT STARTS — EMPTY ARENA, FULL BELIEF<span class="photo-credit">WIKIMEDIA COMMONS · CC BY-SA 4.0 / CC BY 2.0</span></figcaption>
+        </figure>
+        <figure class="c2" data-speed="0.07">
+          <img src="assets/img/court-2.jpg" alt="Outdoor basketball court in daylight" loading="lazy" decoding="async">
+          <figcaption>LINES I RUN<span class="photo-credit">WIKIMEDIA COMMONS · CC BY-SA 4.0 / CC BY 2.0</span></figcaption>
+        </figure>
+        <figure class="c3" data-speed="-0.08">
+          <img src="assets/podcast-mic.jpg" alt="Studio microphone in cinematic light" loading="lazy" decoding="async">
+          <figcaption>36 EPISODES DEEP</figcaption>
+        </figure>
+        <figure class="c4" data-speed="0.05" data-hero="1">
+          <img src="assets/img/nola-3.jpg" alt="Bourbon Street, New Orleans, at night" loading="lazy" decoding="async">
+          <figcaption>NEW CHAPTER LOADING — NOLA<span class="photo-credit">WIKIMEDIA COMMONS · INFROGMATION · CC BY-SA 4.0</span></figcaption>
+        </figure>
+        <figure class="c5" data-speed="-0.06" data-hero="1">
+          <img src="assets/img/typewriter-1.jpg" alt="Hands adjusting a vintage typewriter" loading="lazy" decoding="async">
+          <figcaption>TEN BOOKS, ONE DESK<span class="photo-credit">WIKIMEDIA COMMONS · SHIXART1985 · CC BY 2.0</span></figcaption>
+        </figure>
+        <figure class="c6" data-speed="0.08">
+          <img src="assets/img/arena-8.jpg" alt="Basketball arena seats under bright lights" loading="lazy" decoding="async">
+          <figcaption>BUILT FOR THE LIGHTS<span class="photo-credit">WIKIMEDIA COMMONS · ORRLING · CC BY-SA 3.0</span></figcaption>
+        </figure>
+        <figure class="c7" data-speed="-0.04">
+          <img src="assets/img/court-5.jpg" alt="Outdoor basketball court surrounded by trees" loading="lazy" decoding="async">
+          <figcaption>HOME COURT<span class="photo-credit">WIKIMEDIA COMMONS · CC BY-SA 4.0 / CC BY 2.0</span></figcaption>
+        </figure>
+        <figure class="c8" data-speed="0.06">
+          <img src="assets/img/nola-1.jpg" alt="Canal Street, New Orleans, at night" loading="lazy" decoding="async">
+          <figcaption>CONCORD TO NEW ORLEANS<span class="photo-credit">WIKIMEDIA COMMONS · CC BY 2.0</span></figcaption>
+        </figure>
+        <svg class="scribble scribble-s1" viewBox="0 0 200 80" aria-hidden="true"><path d="M10 60 C 70 10, 130 10, 190 55" fill="none" stroke="#FFC400" stroke-width="6" stroke-linecap="round"/></svg>
+        <svg class="scribble scribble-s2" viewBox="0 0 160 90" aria-hidden="true"><path d="M8 12 C 60 70, 110 70, 152 20" fill="none" stroke="#FFC400" stroke-width="6" stroke-linecap="round"/></svg>
+      </div>
+      <blockquote class="pullquote" data-split>
+        “I DON'T WAIT FOR DOORS. <em>I BUILD THEM.</em>”
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ 4. THE FORK ============ -->
+  <section class="fork" id="fork" data-theme="cream">
+    <div class="wrap">
+      <p class="eyebrow">ONE PERSON. TWO ARENAS.</p>
+      <div class="mode-switch" role="group" aria-label="Site mode">
+        <button class="mode-btn" type="button" data-set-mode="court" aria-pressed="false">ON THE COURT</button>
+        <button class="mode-btn" type="button" data-set-mode="creator" aria-pressed="false">OFF THE COURT</button>
+      </div>
+      <div class="fork-panels">
+        <article class="fork-panel fork-court" data-theme="ink">
+          <div class="fork-bg" style="background-image:url('assets/court-spotlight.webp')" role="img" aria-label="Basketball court floor under a single spotlight"></div>
+          <p class="fork-kicker"><em>On</em></p>
+          <h3 data-split>THE COURT</h3>
+          <p class="fork-copy">The game taught me everything: discipline, patience, how to take a hit and keep moving. Basketball is where the work ethic was forged.</p>
+          <a class="fork-link roll-btn" href="#game" data-cursor="GO"><span>SEE THE GAME</span><span aria-hidden="true">SEE THE GAME</span><i>↓</i></a>
+        </article>
+        <article class="fork-panel fork-craft">
+          <div class="fork-bg" style="background-image:url('assets/paper-grain.webp')" role="img" aria-label="Dark textured paper"></div>
+          <p class="fork-kicker"><em>Off</em></p>
+          <h3 data-split>THE COURT</h3>
+          <p class="fork-copy">Ten books. Thirty-six podcast episodes. A company that builds websites for businesses that want to win. Same discipline — different arena.</p>
+          <a class="fork-link roll-btn" href="#books" data-cursor="GO"><span>SEE THE WORK</span><span aria-hidden="true">SEE THE WORK</span><i>↓</i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GAME BREAK ============ -->
+  <section class="game" id="game" data-theme="ink">
+    <div class="game-media" aria-hidden="true">
+      <div class="game-bg" style="background-image:url('assets/atmosphere-arena.webp')" role="img" aria-label="Basketball arena filled with haze and golden light beams"></div>
+      <video class="game-video" data-video src="assets/video/court-empty.mp4" poster="assets/img/poster-court-empty.jpg"
+        autoplay muted loop playsinline preload="metadata" tabindex="-1"></video>
+    </div>
+    <div class="wrap">
+      <h2 class="game-title" data-split>BUILT IN THE <em>GYM.</em><br>SHOWN UNDER <em>LIGHTS.</em></h2>
+      <p class="game-copy">Nobody sees the early mornings. Everybody sees the moment. I live for both.</p>
+    </div>
+  </section>
+
+  <!-- ============ 4c. INSTRUMENTS — original interactive assets ============ -->
+  <section class="instruments" id="instruments" data-theme="ink">
+    <div class="wrap">
+      <p class="eyebrow light">ORIGINAL INSTRUMENTS</p>
+      <h2 class="section-title light" data-split>BUILT FROM <em>SCRATCH.</em></h2>
+      <p class="section-sub light">Four original pieces, made for this site — drawn, coded, and composed here. Not borrowed, not stock. Touch them.</p>
+
+      <!-- 1 · PUZZLE-PIECE HERO ARTWORK -->
+      <article class="inst" id="inst-puzzle" aria-labelledby="inst-puzzle-h">
+        <div class="inst-head">
+          <h3 class="inst-title" id="inst-puzzle-h">SEAMS / <em>PAGES</em></h3>
+          <p class="inst-copy">A basketball whose seams unwind into the lines of an open book. Scroll fast and the tiles come apart; tap it and it bursts — then every piece finds its way home.</p>
+        </div>
+        <div class="puzzle-stage" id="puzzleStage" data-cursor="BURST">
+          <img class="puzzle-fallback" src="assets/instruments/puzzle-hero.jpg" width="1600" height="1000"
+            alt="Original artwork: a gold-and-cream basketball on near-black, its seams unwinding into the ruled lines of an open book's pages"
+            loading="lazy" decoding="async">
+        </div>
+        <div class="inst-controls">
+          <button class="puzzle-btn roll-btn light" id="puzzleBtn" type="button" data-cursor="BURST"><span>SCATTER</span><span aria-hidden="true">SCATTER</span></button>
+        </div>
+      </article>
+
+      <!-- 2 · PARALLAX DEPTH ARTWORK -->
+      <article class="inst" id="inst-depth" aria-labelledby="inst-depth-h">
+        <div class="inst-head">
+          <h3 class="inst-title" id="inst-depth-h">THREE <em>DEEP</em></h3>
+          <p class="inst-copy">Three original layers — a dark gold wash, a court-line diagram, and book-spine symbols. Move your pointer, or scroll on a phone, and the layers drift apart by a breath.</p>
+        </div>
+        <div class="depth-stage" id="depthStage">
+          <img class="depth-layer depth-bg" src="assets/instruments/depth-bg.jpg" width="1600" height="900" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="depth-layer depth-mid" src="assets/instruments/depth-mid.png" width="1600" height="900" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="depth-layer depth-fg" src="assets/instruments/depth-fg.png" width="1600" height="900" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <p class="depth-caption">Layered original artwork: wash, court lines, symbols.</p>
+        </div>
+      </article>
+
+      <!-- 3 · INTERACTIVE BOOK FAN -->
+      <article class="inst" id="inst-fan" aria-labelledby="inst-fan-h">
+        <div class="inst-head">
+          <h3 class="inst-title" id="inst-fan-h">THE <em>FAN</em></h3>
+          <p class="inst-copy">All ten volumes, fanned like cards in a hand. Flip through with the arrows or your keyboard — pick one and its page opens. Every spine rides with its real published cover.</p>
+        </div>
+        <div class="fan-wrap">
+          <div class="fan" id="bookFan" data-cursor="OPEN" role="group" aria-label="Book fan. Use left and right arrow keys to flip through the ten books; press Enter to open the highlighted book."></div>
+          <div class="fan-bar">
+            <button class="fan-nav roll-btn light" id="fanPrev" type="button" aria-label="Previous book"><span>← PREV</span><span aria-hidden="true">← PREV</span></button>
+            <p class="fan-caption" id="fanCaption" aria-live="polite">01 / 10</p>
+            <button class="fan-nav roll-btn light" id="fanNext" type="button" aria-label="Next book"><span>NEXT →</span><span aria-hidden="true">NEXT →</span></button>
+          </div>
+          <noscript>
+            <img class="fan-static" src="assets/instruments/fan-static.jpg" width="1089" height="642"
+              alt="The ten book spines fanned out in an arc">
+            <p class="inst-copy">The ten volumes, fanned: The Spirit of Solomon · Our Father? · Poems from a Black Boy · Black Boy Poems · Hopeless Romantic · Boys Raised in Silence · The Adventures of Kiminou the Great and Chua the Wise · Kiminou's World of Imagination: The Basics · WHY DID YOU GHOST ME · 7.16.74: An Ode to Rashida.</p>
+          </noscript>
+        </div>
+      </article>
+
+      <!-- 4 · ANIMATED COURT/BOOK SVG -->
+      <article class="inst" id="inst-courtlines" aria-labelledby="inst-courtlines-h">
+        <div class="inst-head">
+          <h3 class="inst-title" id="inst-courtlines-h">COURT / <em>BOOK</em></h3>
+          <p class="inst-copy">One continuous line drawing: a half-court whose boundary lines flow straight into the pages of an open book. Watch it draw itself — then run it back.</p>
+        </div>
+        <svg class="court-svg drawn" id="courtSvg" viewBox="0 0 800 450" role="img" aria-label="Line drawing of a basketball half-court whose lines flow into the pages of an open book">
+          <g fill="none" stroke="#F2EFE6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <path class="cl-path" pathLength="1" style="--d:0s" d="M40,60 H400 V390 H40 Z"/>
+            <path class="cl-path" pathLength="1" style="--d:.15s" d="M40,165 H170 V285 H40"/>
+            <path class="cl-path" pathLength="1" style="--d:.3s" d="M125,225 a45,45 0 1,0 90,0 a45,45 0 1,0 -90,0"/>
+            <path class="cl-path" pathLength="1" style="--d:.45s" d="M52,195 V255"/>
+            <path class="cl-path" pathLength="1" style="--d:.6s" d="M40,67 H138.7 M40,383 H138.7"/>
+            <path class="cl-path" pathLength="1" style="--d:.75s" d="M138.7,67 A170,170 0 0 1 138.7,383"/>
+            <path class="cl-path" pathLength="1" style="--d:1.2s" d="M400,80 C520,60 620,60 720,82 L720,368 C620,346 520,346 400,368"/>
+            <path class="cl-path" pathLength="1" style="--d:1.4s" d="M440,140 C540,128 620,128 690,142"/>
+            <path class="cl-path" pathLength="1" style="--d:1.5s" d="M440,190 C540,178 620,178 690,192"/>
+            <path class="cl-path" pathLength="1" style="--d:1.6s" d="M440,240 C540,228 620,228 690,242"/>
+            <path class="cl-path" pathLength="1" style="--d:1.7s" d="M440,290 C540,278 620,278 690,292"/>
+          </g>
+          <g fill="none" stroke="#FFC400" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <path class="cl-path" pathLength="1" style="--d:.5s" d="M64,225 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
+            <path class="cl-path" pathLength="1" style="--d:.95s" d="M138.7,67 C250,40 320,58 400,80"/>
+            <path class="cl-path" pathLength="1" style="--d:1.05s" d="M138.7,383 C250,410 320,392 400,368"/>
+            <path class="cl-path" pathLength="1" style="--d:1.1s" d="M400,60 V390"/>
+            <path class="cl-path" pathLength="1" style="--d:1.25s" d="M358,225 a42,42 0 1,0 84,0 a42,42 0 1,0 -84,0"/>
+            <path class="cl-path" pathLength="1" style="--d:1.8s" d="M660,78 L660,150 L676,136 L692,150 L692,78"/>
+          </g>
+        </svg>
+        <div class="inst-controls">
+          <button class="roll-btn light" id="courtReplay" type="button" data-cursor="REPLAY"><span>REPLAY DRAW</span><span aria-hidden="true">REPLAY DRAW</span></button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 5. BOOKS ============ -->
+  <section class="books" id="books" data-theme="ink">
+    <div class="wrap">
+      <p class="eyebrow light">THE CATALOG</p>
+      <h2 class="section-title light" data-split>TEN VOLUMES. <em>ONE HAND.</em></h2>
+      <p class="section-sub light"><span class="count" data-count="10">10</span> published books — the collector's set.</p>
+      <div class="book-grid">
+        <article class="book" data-cursor="VIEW" data-cover-type="real" data-cover-src="assets/covers/the-spirit-of-solomon.jpg" data-title="The Spirit of Solomon" data-tag="Faith" data-note="The Spirit of Solomon is a confession wrapped in verse, a testimony of a man who thought he could have it all — without ever paying the price. Paperback $12.99 at Books-A-Million. ISBN 9798316662975." data-search="https://www.booksamillion.com/p/Spirit-Solomon/Kiminou-Knox/9798316662975" data-link-label="GET THIS BOOK">
+          <div class="book-frame"><img class="book-img" src="assets/covers/the-spirit-of-solomon.jpg" alt="Published cover art for The Spirit of Solomon by Kiminou Knox" loading="lazy" decoding="async"></div>
+          <h3 class="book-title">The Spirit of Solomon</h3>
+          <p class="book-tag">Faith</p>
+        </article>
+        <article class="book" data-cursor="VIEW" data-cover-type="real" data-cover-src="assets/covers/our-father.jpg" data-title="Our Father?" data-tag="" data-note="What do you say to God when you&rsquo;re not sure He&rsquo;s listening? What do you ask when you&rsquo;ve been hurt by the very faith that was supposed to save you? Our Father? by Kiminou Knox is a gutting, spiritually honest poetry collection that confronts the complexity of faith — the doubt, the grief, the unanswered prayers, and the stubborn, aching hope that refuses to die. These poems are not safe church poetry. They are the questions you were never allowed to ask out loud. Through raw, unfiltered verse, Knox wrestles with God the way Jacob wrestled with the angel — refusing to let go until something real comes through. This is poetry for believers who have questioned everything. For the spiritually wounded. For anyone standing at the crossroads of faith and doubt and not knowing which way to walk. Themes include: faith, doubt, spiritual trauma, grief, prayer, divine silence, healing, and redemption. ISBN 9798316682850." data-search="https://www.amazon.com/dp/B0F3VBVWCM" data-link-label="GET THIS BOOK">
+          <div class="book-frame"><img class="book-img" src="assets/covers/our-father.jpg" alt="Published cover art for Our Father? by Kiminou Knox" loading="lazy" decoding="async"></div>
+          <h3 class="book-title">Our Father?</h3>
+        </article>
+        <article class="book" data-cursor="VIEW" data-cover-type="real" data-cover-src="assets/covers/poems-from-a-black-boy.jpg" data-title="Poems from a Black Boy" data-tag="Poetry" data-note="What does it really mean to grow up Black, to carry that weight, to survive it, and to still become something? Poems From A Black Boy by Kiminou Knox is a fearless, emotionally raw poetry collection that confronts the full truth of the Black male experience — identity, silence, trauma, resilience, joy, love, and the complicated road to manhood. This is not a safe book. It is an honest one. Through bold, unflinching verse, Knox explores what it means to inherit pain and still choose healing. What it means to be a son, a father, a man in a world that often refuses to see you fully. What it means to carry generations on your back and still dare to dream. Perfect for readers who appreciate contemporary Black poetry, spoken word culture, social justice literature, and the voices of emerging Black male authors. Essential reading for fans of Saul Williams, Jason Reynolds, and Ross Gay. This is the book Kiminou Knox was born to write — and the one every Black boy deserves to find." data-search="https://www.amazon.com/dp/B0FT25WKWP" data-link-label="GET THIS BOOK">
+          <div class="book-frame"><img class="book-img" src="assets/covers/poems-from-a-black-boy.jpg" alt="Published cover art for Poems from a Black Boy by Kiminou Knox" loading="lazy" decoding="async"></div>
+          <h3 class="book-title">Poems from a Black Boy</h3>
+          <p class="book-tag">Poetry</p>
+        </article>
+        <article class="book" data-cursor="VIEW" data-cover-type="type" data-title="Black Boy Poems" data-tag="Poetry" data-note="&quot;Poems from a Black Boy&quot; is not just poetry — it is testimony, memory, and survival. In this bold and unflinching debut, Kiminou Knox takes readers on a journey through identity, silence, trauma, and redemption. With a voice that is both raw and lyrical, he explores the weight of generational pain, the contradictions of faith, the scars of silence, and the unbreakable pursuit of joy. From the quiet resilience of Black boyhood to the joy of love, marriage, and fatherhood, Knox captures the fullness of the Black experience — its pain, its resistance, and its triumph. Each section unfolds like a mirror, reflecting both personal battles and universal truths: Identity &amp; Resilience: reclaiming the self against stereotypes and silence. Love &amp; Healing: intimate portraits of partnership, joy, and family. Pain &amp; Redemption: confronting trauma while daring to imagine freedom. Part poetry, part reflection, Poems from a Black Boy refuses to reduce Blackness to suffering alone. It is as much about laughter at the cookout as it is about the fire of generational struggle. It is about what we inherit, what we carry, and what we choose to pass on. For the Black boy who was told to be hard when all he wanted was to be held — this book is for you. ISBN 9798267606912." data-search="https://bookshop.org/p/books/black-boy-poems-kiminou-knox/aaa3d62740820b18?ean=9798267606912&next=t&" data-link-label="GET THIS BOOK">
+          <div class="cover v4"><span class="cover-author">KIMINOU KNOX</span><span class="cover-vol">Black Boy<br>Poems</span><span class="cover-word"><em>Poetry</em></span></div>
+          <h3 class="book-title">Black Boy Poems</h3>
+          <p class="book-tag">Poetry</p>
+        </article>
+        <article class="book" data-cursor="VIEW" data-cover-type="real" data-cover-src="assets/covers/hopeless-romantic.jpg" data-title="Hopeless Romantic" data-tag="" data-note="Hopeless Romantic by Kiminou Knox is the poetry collection for everyone who has ever loved too hard, been left too fast, and felt too much to pretend it didn&rsquo;t matter. Raw, honest, and emotionally fearless — this is the book you read at 2am when the feelings are too big for sleep. Through bold, aching verse, Kiminou Knox explores the full spectrum of modern love: the electricity of infatuation, the silence of heartbreak, the shame of staying too long, and the long road back to yourself. This is Black love, young love, broken love, and healing love — all of it on the page without apology. Hopeless Romantic is a love letter and a warning. It will make you feel seen, understood, and finally brave enough to let go. Perfect for fans of Rupi Kaur, Lang Leav, Atticus, and Yrsa Daley-Ward. Essential reading for anyone healing from heartbreak, navigating toxic relationships, or searching for poetry about love, loss, vulnerability, and self-worth. ISBN 9798291608128." data-search="https://www.amazon.com/dp/B0FH1YWJJB" data-link-label="GET THIS BOOK">
+          <div class="book-frame"><img class="book-img" src="assets/covers/hopeless-romantic.jpg" alt="Published cover art for Hopeless Romantic by Kiminou Knox" loading="lazy" decoding="async"></div>
+          <h3 class="book-title">Hopeless Romantic</h3>
+        </article>
+        <article class="book" data-cursor="VIEW" data-cover-type="real" data-cover-src="assets/covers/boys-raised-in-silence.jpg" data-title="Boys Raised in Silence" data-tag="Poetry" data-note="Some boys are taught that silence is strength. This book is about what happens when that silence becomes a prison. Boys Raised In Silence by Kiminou Knox is an emotionally devastating and ultimately healing poetry collection about masculinity, emotional suppression, fatherhood, trauma, and the long, hard work of learning to feel again. Told in four acts, these raw, minimalist poems follow a boy who was never taught how to speak his pain — and the man he had to become in order to break that cycle. This is a book for every man who was told to be tough. For every son who watched his father disappear into silence. For every boy who learned too early that emotions were a weakness. And for everyone who has loved someone trapped behind walls they didn&rsquo;t know how to tear down. Themes include: emotional trauma, Black masculinity, mental health, generational healing, fatherhood, and the power of vulnerability. ISBN 9798316735821." data-search="https://www.amazon.com/dp/B0FT23RMGT" data-link-label="GET THIS BOOK">
+          <div class="book-frame"><img class="book-img" src="assets/covers/boys-raised-in-silence.jpg" alt="Published cover art for Boys Raised in Silence by Kiminou Knox" loading="lazy" decoding="async"></div>
+          <h3 class="book-title">Boys Raised in Silence</h3>
+          <p class="book-tag">Poetry</p>
+        </article>
+        <article class="book" data-cursor="VIEW" data-cover-type="real" data-cover-src="assets/covers/kiminou-the-great-and-chua-the-wise.jpg" data-title="The Adventures of Kiminou the Great and Chua the Wise" data-tag="Children&apos;s" data-note="Two brothers. One adventure. A story that will make every child believe they are great. The Adventures of Kiminou the Great and Chua the Wise is a bold, joyful children&rsquo;s book by Kiminou Knox that celebrates brotherhood, Black Boy Joy, cultural pride, and the power of imagination. Follow Kiminou and Chua as they take on exciting adventures that test their courage, sharpen their wisdom, and prove that real strength comes from who you are — not just what you can do. This is the book Black and Brown children deserve: stories where they are the heroes, the dreamers, and the ones who save the day. Every page is packed with heart, humor, and the kind of magic that makes kids want to read it again and again. Perfect for ages 4–10. Great for bedtime reading, classroom read-alouds, and any family that wants their children to grow up knowing they are capable of greatness. ISBN 9798316591204." data-search="https://play.google.com/store/books/details/Kiminou_Knox_The_Adventures_of_Kiminou_the_Great_a?id=CHyKEQAAQBAJ" data-link-label="GET THIS BOOK">
+          <div class="book-frame"><img class="book-img" src="assets/covers/kiminou-the-great-and-chua-the-wise.jpg" alt="Published cover art for The Adventures of Kiminou the Great and Chua the Wise by Kiminou Knox" loading="lazy" decoding="async"></div>
+          <h3 class="book-title">The Adventures of Kiminou the Great and Chua the Wise</h3>
+          <p class="book-tag">Children&apos;s</p>
+        </article>
+        <article class="book" data-cursor="VIEW" data-cover-type="real" data-cover-src="assets/covers/kiminous-world-of-imagination.jpg" data-title="Kiminou&apos;s World of Imagination: The Basics" data-tag="" data-note="Spark your child&rsquo;s creativity from page one. Kiminou&rsquo;s World of Imagination: The Basics by Kiminou Knox is a vibrant, beginner-friendly coloring and creativity book designed for young artists ages 3 and up. Packed with playful characters, cute animals, silly monsters, magical creatures, and exciting vehicles, every page invites kids to color, create, and build confidence in their own imagination. More than just a coloring book — this is a creativity-building tool. Each illustration is designed to develop fine motor skills, encourage focus and self-expression, and make art feel like play. Simple enough for the youngest learners, engaging enough to keep older kids coming back for more. Perfect for home use, classrooms, and quiet time activities." data-search="https://play.google.com/store/books/details?id=KArCEQAAQBAJ" data-link-label="GET THIS BOOK">
+          <div class="book-frame"><img class="book-img" src="assets/covers/kiminous-world-of-imagination.jpg" alt="Published cover art for Kiminou&apos;s World of Imagination: The Basics by Kiminou Knox" loading="lazy" decoding="async"></div>
+          <h3 class="book-title">Kiminou&apos;s World of Imagination: The Basics</h3>
+        </article>
+        <article class="book" data-cursor="VIEW" data-cover-type="real" data-cover-src="assets/covers/why-did-you-ghost-me.jpg" data-title="WHY DID YOU GHOST ME" data-tag="" data-note="At 2:11 a.m., the phone is still bright. The conversation is not. For eleven days, Kiminou Knox sat in his kitchen refreshing a thread that had already gone quiet — forty or fifty checks some days, no fight to replay, no goodbye to argue with. Just a silence that kept its shape. Why Did You Ghost Me follows that silence through five movements: Signal, Static, Left on Read, No Service, and Delivered. These poems keep the receipts — the weather texts, the jean jacket, the dying plant, the three blinking dots that never become a sentence. Some rhyme because grief still wants a pattern. Others refuse the clean ending the relationship never gave. Then the question turns. The person who was left becomes the person leaving. The wound changes hands. What begins as a search for closure becomes a harder confession about love, avoidance, memory, and the small cruelties people can commit while still believing they are protecting their peace. This collection is for anyone who has refreshed a conversation that will never say anything back — and anyone honest enough to wonder whether they have ever been the silence on somebody else&rsquo;s screen." data-search="https://www.amazon.com/dp/B0H8XZ7N6K" data-link-label="GET THIS BOOK">
+          <div class="book-frame"><img class="book-img" src="assets/covers/why-did-you-ghost-me.jpg" alt="Published cover art for Why Did You Ghost Me by Kiminou Knox" loading="lazy" decoding="async"></div>
+          <h3 class="book-title">WHY DID YOU GHOST ME</h3>
+        </article>
+        <article class="book" data-cursor="VIEW" data-cover-type="real" data-cover-src="assets/covers/7-16-74-an-ode-to-rashida.jpg" data-title="7.16.74: An Ode to Rashida" data-tag="" data-note="One son. One mother. Fifty-two poems. Seventy-four pages of love you can hold. 7.16.74: An Ode to Rashida is a heartfelt African American poetry collection and birthday tribute book — a son&rsquo;s love letter to the single Black mother who raised him, written to give her flowers while she can still smell them. Born July 16, 1974, in East Palo Alto, California, Rashida Knox is six feet of Bay Area soul: a gifted singer whose voice could quiet a room, a brilliant Silicon Valley marketer who made other people&rsquo;s ideas famous, a woman of faith who walked the ancient stones of Jerusalem and the City of David, and a mother who signed every line of every form and never once asked her son to dream smaller. Across four movements — the woman before motherhood, the house she built with her body, everything her son was too young to see, and the flowers she deserves now — these fifty-two poems (one for every year of her life) travel through hot combs and Sunday gumbo, Stevie Wonder Saturdays and Aretha Franklin on her father&rsquo;s record console, Prince and D&rsquo;Angelo, Bay Area hip-hop, school forms with one empty box, kitchen-table arithmetic, and the quiet heroism of a Black woman who was called strong so often that nobody asked what it weighed. Read it in order. Bring tissues. Then go call your mama." data-search="https://www.amazon.com/dp/B0H92Q6PM2" data-link-label="GET THIS BOOK">
+          <div class="book-frame"><img class="book-img" src="assets/covers/7-16-74-an-ode-to-rashida.jpg" alt="Published cover art for 7.16.74: An Ode to Rashida by Kiminou Knox" loading="lazy" decoding="async"></div>
+          <h3 class="book-title">7.16.74: An Ode to Rashida</h3>
+        </article>
+      </div>
+      <p class="books-note light">All ten volumes are shown with their real published cover art, straight from the listings — Books-A-Million, Amazon, Bookshop.org, and Google Play Books. Every volume written, built, and published by hand. No ghostwriters. No shortcuts.</p>
+    </div>
+  </section>
+
+
+  <!-- ============ 5b. REEL ============ -->
+  <section class="reel" id="reel" data-theme="ink">
+    <div class="wrap">
+      <p class="eyebrow light">IN MOTION</p>
+      <h2 class="section-title light" data-split>EVERY <em>ANGLE.</em></h2>
+      <p class="section-sub light">The game from above. The city after dark. Real footage, no filters.</p>
+      <div class="reel-grid">
+        <figure class="reel-card reel-wide">
+          <video data-video src="assets/video/courts-aerial.mp4" poster="assets/img/poster-courts-aerial.jpg"
+            muted loop playsinline preload="metadata" aria-label="Aerial footage of outdoor basketball courts"></video>
+          <figcaption><span>COURTS FROM ABOVE</span>
+            <button class="reel-toggle" type="button" aria-pressed="false" data-cursor="PLAY"><span class="rt-play">PLAY</span><span class="rt-pause">PAUSE</span></button>
+          </figcaption>
+        </figure>
+        <figure class="reel-card">
+          <video data-video src="assets/video/city-bokeh.mp4" poster="assets/img/poster-city-bokeh.jpg"
+            muted loop playsinline preload="metadata" aria-label="City lights blurred at night"></video>
+          <figcaption><span>CITY AFTER DARK</span>
+            <button class="reel-toggle" type="button" aria-pressed="false" data-cursor="PLAY"><span class="rt-play">PLAY</span><span class="rt-pause">PAUSE</span></button>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. KIMYAPS ============ -->
+  <section class="kimyaps" id="kimyaps" data-theme="cream">
+    <div class="wrap">
+      <p class="eyebrow">THE PODCAST</p>
+      <h2 class="section-title" data-split>KIM<em>YAPS</em></h2>
+      <p class="kimyaps-lede"><span class="count" data-count="36">36</span> EPISODES. REAL TALK ON FAITH, DISCIPLINE, MONEY, AND THE CRAFT — NO SCRIPTS, NO PERFORMING, JUST THE TRUTH AS I LIVE IT.</p>
+      <figure class="kimyaps-fig" data-speed="-0.05">
+        <img src="assets/podcast-mic.jpg" alt="Studio microphone glowing in cinematic light" loading="lazy" decoding="async">
+      </figure>
+      <div class="ep-index">
+        <p class="eyebrow">EPISODE INDEX</p>
+        <h3 class="ep-title">THE FIRST <em>TWELVE.</em></h3>
+        <p class="ep-sub">The first twelve published episodes — watch them straight from the channel. The full archive lives on YouTube.</p>
+        <ol class="ep-list">
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=ElCYV4hAuKE" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">01</span><span class="ep-name">Healthy Love Feels Boring? Trauma Loops and Peace</span><span class="ep-date">Feb 26, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=DsZmgOimnvU" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">02</span><span class="ep-name">Cheating, Accountability, and Modern Dating</span><span class="ep-date">Feb 26, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=c9TQOktnUuo" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">03</span><span class="ep-name">Spiritual Aesthetics and Toxic Dating Patterns</span><span class="ep-date">Feb 27, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=mWM9y3EJO7E" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">04</span><span class="ep-name">Manipulation in Relationships Part 1</span><span class="ep-date">Feb 28, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=MZ74Y08Rsrc" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">05</span><span class="ep-name">Christianity, Islam, and the Gospel Part 1</span><span class="ep-date">Mar 6, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=QAUYK7OGdMM" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">06</span><span class="ep-name">Christianity, Islam, and the Gospel Part 2</span><span class="ep-date">Mar 7, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=iida4ELSjWc" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">07</span><span class="ep-name">Jesus Is God: My Case for Christ Part 3</span><span class="ep-date">Mar 8, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=b69hn-WNElU" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">08</span><span class="ep-name">When Pain Becomes Your Personality</span><span class="ep-date">Mar 11, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=4nibw7pXtTU" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">09</span><span class="ep-name">Why We Get Petty and Distant When Hurt</span><span class="ep-date">Mar 17, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=FXPQ3JWhYzI" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">10</span><span class="ep-name">Why Men Say I&rsquo;m Good</span><span class="ep-date">Apr 13, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=FUTyY02WWGc" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">11</span><span class="ep-name">What We Inherit: Generational Trauma and Healing</span><span class="ep-date">Apr 15, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+          <li class="ep-row"><a href="https://www.youtube.com/watch?v=i9A5hHOiOAc" target="_blank" rel="noopener" data-cursor="WATCH"><span class="ep-num">12</span><span class="ep-name">Trauma Bonds and Jesus</span><span class="ep-date">May 9, 2026</span><span class="ep-go" aria-hidden="true">↗</span></a></li>
+        </ol>
+        <a class="ep-all roll-btn" href="https://www.youtube.com/channel/UCf_kl6Rpi7ZZLRcviXCzTHg" target="_blank" rel="noopener"><span>FULL ARCHIVE ON YOUTUBE</span><span aria-hidden="true">FULL ARCHIVE ON YOUTUBE</span><i>↗</i></a>
+      </div>
+    </div>
+    <div class="ticker ticker-cream" aria-hidden="true">
+      <div class="ticker-track">
+        <span>FAITH — DISCIPLINE — CRAFT — MONEY — MINDSET — BOOKS — BASKETBALL — FAITH — DISCIPLINE — CRAFT — MONEY — MINDSET — BOOKS — BASKETBALL —&nbsp;</span>
+        <span>FAITH — DISCIPLINE — CRAFT — MONEY — MINDSET — BOOKS — BASKETBALL — FAITH — DISCIPLINE — CRAFT — MONEY — MINDSET — BOOKS — BASKETBALL —&nbsp;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 7. WORK ============ -->
+  <section class="work" id="work" data-theme="ink">
+    <div class="wrap">
+      <p class="eyebrow light">AAFC — THE COMPANY</p>
+      <h2 class="section-title light" data-split>I BUILD WEBSITES FOR BUSINESSES THAT WANT TO <em>WIN.</em></h2>
+      <ul class="services">
+        <li><span class="svc-index">01</span><span class="svc-name">WEBSITE DESIGN &amp; BUILDS</span><span class="svc-desc">From first sketch to launch — fast, sharp, built to convert.</span></li>
+        <li><span class="svc-index">02</span><span class="svc-name">BRAND &amp; CONTENT SYSTEMS</span><span class="svc-desc">The words, the look, the engine that keeps it running.</span></li>
+        <li><span class="svc-index">03</span><span class="svc-name">LAUNCH &amp; GROWTH</span><span class="svc-desc">Ship it, measure it, make it better every month.</span></li>
+      </ul>
+      <a class="cta roll-btn gold" href="mailto:knoxkiminou1@gmail.com?subject=Project%20inquiry%20—%20let%27s%20build"><span>START A PROJECT</span><span aria-hidden="true">START A PROJECT</span><i>→</i></a>
+    </div>
+  </section>
+
+  <!-- ============ 8. SOCIALS ============ -->
+  <section class="socials" id="socials" data-theme="cream">
+    <div class="wrap">
+      <p class="eyebrow">FIND ME</p>
+      <h2 class="section-title" data-split>EVERYWHERE THAT <em>MATTERS.</em></h2>
+      <ul class="social-list">
+        <li><a class="roll-btn" href="https://www.youtube.com/channel/UCf_kl6Rpi7ZZLRcviXCzTHg" target="_blank" rel="noopener"><span>YOUTUBE</span><span aria-hidden="true">YOUTUBE</span><i>↗</i></a></li>
+        <li><span class="social-text">INSTAGRAM <i>—</i></span></li>
+        <li><span class="social-text">SPOTIFY <i>—</i></span></li>
+        <li><span class="social-text">TIKTOK <i>—</i></span></li>
+      </ul>
+      <p class="socials-note">Video drops weekly. Books live forever.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 9. FOOTER ============ -->
+<footer class="footer" id="footer" data-theme="ink">
+  <div class="footer-card">
+    <div class="wrap">
+      <h2 class="footer-title" data-split>BUILT, <em>NOT GIVEN.</em></h2>
+      <svg class="scribble scribble-sig" viewBox="0 0 300 90" aria-hidden="true"><path d="M12 62 C 70 18, 130 20, 170 55 C 200 80, 240 78, 288 30 M 40 70 C 110 55, 200 50, 260 62" fill="none" stroke="#FFC400" stroke-width="5" stroke-linecap="round"/></svg>
+      <div class="footer-cols">
+        <div>
+          <p class="foot-head">INDEX</p>
+          <a href="#manifesto">Manifesto</a>
+          <a href="#books">Books</a>
+          <a href="#reel">Reel</a>
+          <a href="#kimyaps">KimYaps</a>
+          <a href="#work">Work</a>
+          <a href="lab.html">The Lab</a>
+        </div>
+        <div>
+          <p class="foot-head">CONTACT</p>
+          <a href="mailto:knoxkiminou1@gmail.com">knoxkiminou1@gmail.com</a>
+          <a href="https://www.youtube.com/channel/UCf_kl6Rpi7ZZLRcviXCzTHg" target="_blank" rel="noopener">YouTube ↗</a>
+        </div>
+        <div>
+          <p class="foot-head">BASED</p>
+          <p>Concord, California<br>New Orleans, Louisiana</p>
+        </div>
+      </div>
+      <p class="foot-base">© 2026 KIMINOU KNOX — ALL RIGHTS RESERVED<br><span class="foot-credits">IMAGERY: WIKIMEDIA COMMONS CONTRIBUTORS (CC) · FOOTAGE: COVERR · BOOK COVERS: BOOKS-A-MILLION · AMAZON · BOOKSHOP.ORG · GOOGLE PLAY BOOKS · PORTRAIT: KIMINOU KNOX</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- BOOK DETAIL OVERLAY -->
+<div class="book-modal" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle" aria-hidden="true">
+  <div class="book-modal-backdrop" data-close-modal></div>
+  <div class="book-modal-card">
+    <button class="book-modal-close" type="button" data-close-modal aria-label="Close book details">×</button>
+    <div class="book-modal-cover" id="bookModalCover"></div>
+    <div class="book-modal-body">
+      <p class="eyebrow light">THE CATALOG</p>
+      <h3 id="bookModalTitle"></h3>
+      <p class="book-modal-tag" id="bookModalTag"></p>
+      <p class="book-modal-note" id="bookModalNote"></p>
+      <p class="book-modal-real">Every title here is a real, published book — written, built, and published by hand.</p>
+      <a class="book-modal-link roll-btn" id="bookModalLink" target="_blank" rel="noopener"><span class="link-label">SEARCH FOR THIS BOOK</span><span class="link-label" aria-hidden="true">SEARCH FOR THIS BOOK</span><i>↗</i></a>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/motion.js" defer></script>
+<script src="js/assets.js" defer></script>
+<script src="js/hero-face.js" defer></script>
+</body>
+</html>
