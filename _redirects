@@ -1,0 +1,38 @@
+# Cloudflare Pages redirects - ported from vercel.json (the Vercel version of record) plus the SPA fallback Pages needs.
+/home / 301
+/press-kit /press 301
+/presskit /press 301
+/photos /image-sitemap.xml 302
+/photos/ /image-sitemap.xml 302
+/kimyaps /podcast 301
+/kimyaps/ /podcast 301
+/basketball /sports 301
+/basketball/ /sports 301
+/blog/seven-books-before-twenty-why-i-couldnt-stop /blog/ten-books-before-twenty-why-i-couldnt-stop 301
+/blog/seven-books-before-twenty-why-i-couldnt-stop/ /blog/ten-books-before-twenty-why-i-couldnt-stop 301
+/blog/eight-books-before-twenty-why-i-couldnt-stop /blog/ten-books-before-twenty-why-i-couldnt-stop 301
+/blog/eight-books-before-twenty-why-i-couldnt-stop/ /blog/ten-books-before-twenty-why-i-couldnt-stop 301
+/photos/kiminou-knox/kiminou-knox-indoor-selfie-portrait.jpg /photos/kiminou-knox/kiminou-knox-close-portrait-black-shirt.jpg 301
+/photos/kiminou-knox/kiminou-knox-football-team-tunnel.jpg /photos/kiminou-knox/kiminou-knox-basketball-team-sideline.jpg 301
+/photos/kiminou-knox/kiminou-knox-basketball-huddle.jpg /photos/kiminou-knox/kiminou-knox-basketball-team-sideline.jpg 301
+/photos/kiminou-knox/kiminou-knox-football-media-day.jpg /photos/kiminou-knox/kiminou-knox-football-field-photo.jpg 301
+/photos/kiminou-knox/kiminou-knox-smiling-blazer-portrait.jpg /photos/kiminou-knox/kiminou-knox-official-author-headshot-2026.jpg 301
+/photos/kiminou-knox/kiminou-knox-speaking-event-podium.png /photos/kiminou-knox/kiminou-knox-speaking-taun-hall-youth-summit-event-2025.jpg 301
+/photos/kiminou-knox/kiminou-knox-football-uniform.jpg /photos/kiminou-knox/kiminou-knox-ygnacio-football-locker-room.jpg 301
+/photos/kiminou-knox/kiminou-knox-basketball-game-action.jpg /photos/kiminou-knox/kiminou-knox-basketball-jump-shot.jpg 301
+/photos/brown-suit-author.jpg /photos/kiminou-knox/kiminou-knox-football-game-action.jpg 301
+/photos/author-portrait.jpg /photos/kiminou-knox/kiminou-knox-football-game-action.jpg 301
+/photos/711053A3-6306-4E2F-B87D-8290CDFB28E2_1757265360064.jpeg /photos/kiminou-knox/kiminou-knox-football-game-action.jpg 301
+/photos/hero-portrait.jpg /photos/kiminou-knox/kiminou-knox-official-author-headshot-2026.jpg 301
+/photos/youth-leader-portrait.jpg /photos/kiminou-knox/kiminou-knox-official-author-headshot-2026.jpg 301
+/photos/2DF96290-AD3D-41A5-A240-B9609CAF345D_1757265334900.jpeg /photos/kiminou-knox/kiminou-knox-official-author-headshot-2026.jpg 301
+/photos/entrepreneur-style.jpg /photos/kiminou-knox/kiminou-knox-basketball-team-sideline.jpg 301
+/photos/8332522F-3820-42C1-B85B-1137C30F203B_1757265360065.jpeg /photos/kiminou-knox/kiminou-knox-basketball-team-sideline.jpg 301
+/photos/kiminou-knox-04-indoor-selfie-portrait.jpg /photos/kiminou-knox/kiminou-knox-close-portrait-black-shirt.jpg 301
+/photos/kiminou-knox-05-outdoor-portrait-documents.jpg /photos/kiminou-knox/kiminou-knox-outdoor-portrait-documents.jpg 301
+/photos/kiminou-knox-07-basketball-media-portrait.jpg /photos/kiminou-knox/kiminou-knox-basketball-media-portrait-red-uniform.jpg 301
+/books/black-boy-poems /books/poems-black-boy 301
+/books/black-boy-poems/ /books/poems-black-boy 301
+
+# SPA fallback (mirrors the vercel.json rewrite; static files and prerendered routes take precedence)
+/* /index.html 200

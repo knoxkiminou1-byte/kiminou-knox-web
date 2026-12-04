@@ -1,0 +1,253 @@
+[
+  {
+    "id": "spirit-solomon",
+    "title": "The Spirit of Solomon",
+    "subtitle": "What is Love To A Man Made To Destroy It",
+    "year": 2025,
+    "isbn": "9798316662975",
+    "cover": "/books/spirit-of-solomon-cover.jpg",
+    "pdf": "/books/spirit-of-solomon-sample.pdf",
+    "themes": [
+      "Wisdom",
+      "Faith",
+      "Reckoning"
+    ],
+    "description": "A confession in verse tracing the rise and fall of a man who believed he could have it all without paying the price.",
+    "buyLinks": {
+      "amazon": "https://www.amazon.com/dp/B0F48XNF15",
+      "googleBooks": "https://play.google.com/store/books/details?id=yIRsEQAAQBAJ",
+      "bookshop": "https://bookshop.org/p/books/the-spirit-of-solomon-what-is-love-to-a-man-made-to-destroy-it/6a03b29b81766c60",
+      "bn": null
+    },
+    "featured": true,
+    "datePublished": "2025-04-03",
+    "genre": "Poetry",
+    "samplePoems": []
+  },
+  {
+    "id": "our-father",
+    "title": "Our Father?",
+    "subtitle": "A Poetic Journey Through Faith, Doubt, and Divine Silence",
+    "year": 2025,
+    "isbn": "9798316682850",
+    "cover": "/books/our-father-cover.jpg",
+    "pdf": "/books/our-father-sample.pdf",
+    "themes": [
+      "Faith",
+      "Silence",
+      "Searching"
+    ],
+    "description": "A candid wrestling with prayer and presence—when belief collides with unanswered questions.",
+    "buyLinks": {
+      "amazon": "https://www.amazon.com/dp/B0F3VBVWCM",
+      "googleBooks": "https://play.google.com/store/books/details?id=PbFNEQAAQBAJ",
+      "bookshop": null,
+      "bn": null
+    },
+    "datePublished": "2025-03-11",
+    "genre": "Poetry",
+    "samplePoems": []
+  },
+  {
+    "id": "poems-black-boy",
+    "title": "Poems from a Black Boy",
+    "subtitle": "Poems from the Weight of Black Boyhood",
+    "year": 2025,
+    "isbn": "9798267606912",
+    "cover": "/books/poems-from-a-black-boy-cover.jpg",
+    "pdf": "/books/poems-from-a-black-boy-sample.pdf",
+    "themes": [
+      "Identity",
+      "Heritage",
+      "Resilience"
+    ],
+    "description": "Raw, unfiltered verse on belonging, history, and the beauty found in surviving and becoming. Also published in paperback as Black Boy Poems.",
+    "buyLinks": {
+      "amazon": "https://www.amazon.com/dp/B0FT25WKWP",
+      "googleBooks": "https://play.google.com/store/books/details?id=0HuKEQAAQBAJ",
+      "bookshop": null,
+      "bn": null
+    },
+    "genre": "Poetry",
+    "datePublished": "2025-09-28",
+    "samplePoems": []
+  },
+  {
+    "id": "my-father",
+    "title": "My Father",
+    "subtitle": "Love Letters to God",
+    "year": 2026,
+    "isbn": "9798188097127",
+    "datePublished": "2026-07-20",
+    "numberOfPages": 133,
+    "cover": "/covers/my-father-remastered-edition.jpg",
+    "pdf": "",
+    "themes": [
+      "Fatherhood",
+      "Faith",
+      "Grace"
+    ],
+    "description": "Contemporary Christian poetry about fatherhood, depression, work, prayer, the Black Church, religious trauma, grace, and the way a struggling believer's questions change when life makes him a father too.",
+    "buyLinks": {
+      "amazon": "https://www.amazon.com/dp/B0H9K1LNKP",
+      "googleBooks": "https://play.google.com/store/books/details?id=HUT2EQAAQBAJ",
+      "bookshop": null,
+      "bn": null
+    },
+    "genre": "Poetry",
+    "samplePoems": []
+  },
+  {
+    "id": "hopeless-romantic",
+    "title": "Hopeless Romantic",
+    "subtitle": "Love Poems for the Ones Who Feel Everything",
+    "year": 2025,
+    "isbn": "9798291608128",
+    "cover": "/books/hopeless-romantic-cover.jpg",
+    "pdf": "/books/hopeless-romantic-sample.pdf",
+    "themes": [
+      "Love",
+      "Heartbreak",
+      "Healing"
+    ],
+    "description": "An intimate, emotionally charged collection on longing, closure, and the courage to stay tender.",
+    "buyLinks": {
+      "amazon": "https://www.amazon.com/dp/B0FH1YWJJB",
+      "googleBooks": "https://play.google.com/store/books/details?id=AdZrEQAAQBAJ",
+      "bookshop": null,
+      "bn": null
+    },
+    "featured": false,
+    "datePublished": "2025-07-07",
+    "genre": "Poetry",
+    "samplePoems": []
+  },
+  {
+    "id": "boys-raised-in-silence",
+    "title": "Boys Raised in Silence",
+    "subtitle": "Poems for the Things We Were Never Allowed to Feel",
+    "year": 2025,
+    "isbn": "9798267592383",
+    "cover": "/covers/boys-raised-in-silence-title-card.svg",
+    "pdf": "",
+    "themes": [
+      "Silence",
+      "Masculinity",
+      "Healing"
+    ],
+    "description": "A powerful exploration of the cost of silence and the courage required to speak your truth as a young Black man.",
+    "buyLinks": {
+      "amazon": "https://www.amazon.com/dp/B0FT23RMGT",
+      "googleBooks": "https://play.google.com/store/books/details?id=pHuKEQAAQBAJ",
+      "bookshop": null,
+      "bn": null
+    },
+    "datePublished": "2025-09-28",
+    "genre": "Poetry",
+    "samplePoems": []
+  },
+  {
+    "id": "adventures-kiminou-chua",
+    "title": "The Adventures of Kiminou the Great and Chua the Wise",
+    "subtitle": "A Story of Brotherhood, Culture, and Black Boy Joy",
+    "year": 2025,
+    "isbn": "",
+    "cover": "/covers/kiminou-knox-adventures-kiminou-great-chua.png",
+    "pdf": "",
+    "themes": [
+      "Friendship",
+      "Growth",
+      "Adventure"
+    ],
+    "description": "A whimsical tale of two friends learning that courage and wisdom work best together on life's greatest adventures.",
+    "buyLinks": {
+      "amazon": null,
+      "googleBooks": "https://play.google.com/store/books/details/Kiminou_Knox_The_Adventures_of_Kiminou_the_Great_a?id=CHyKEQAAQBAJ",
+      "bookshop": null,
+      "bn": null
+    },
+    "datePublished": "2025-09-28",
+    "genre": "Children's literature",
+    "contributors": [
+      {
+        "name": "Matsoua Malonga",
+        "role": "Co-author"
+      }
+    ],
+    "samplePoems": []
+  },
+  {
+    "id": "world-of-imagination",
+    "title": "Kiminou's World of Imagination: The Basics",
+    "subtitle": "",
+    "year": 2026,
+    "isbn": "",
+    "cover": "/covers/kiminou-knox-world-of-imagination.png",
+    "pdf": "",
+    "themes": [
+      "Imagination",
+      "Children",
+      "Creativity"
+    ],
+    "description": "A children's book about imagination, play, and the power of believing in what you can build.",
+    "buyLinks": {
+      "amazon": null,
+      "googleBooks": "https://play.google.com/store/books/details?id=KArCEQAAQBAJ",
+      "bookshop": null,
+      "bn": null
+    },
+    "datePublished": "2026-02-18",
+    "genre": "Children's literature",
+    "samplePoems": []
+  },
+  {
+    "id": "why-did-you-ghost-me",
+    "title": "WHY DID YOU GHOST ME",
+    "subtitle": "Poems from a Ghosted Lover",
+    "year": 2026,
+    "isbn": "",
+    "cover": "/covers/why-did-you-ghost-me.jpg",
+    "pdf": "",
+    "themes": [
+      "Love",
+      "Absence",
+      "Healing"
+    ],
+    "description": "Poems about abrupt absence, unanswered questions, heartbreak, and rebuilding after being ghosted.",
+    "buyLinks": {
+      "amazon": "https://www.amazon.com/dp/B0H8XZ7N6K",
+      "googleBooks": "https://play.google.com/store/books/details?id=zB_1EQAAQBAJ",
+      "bookshop": null,
+      "bn": null
+    },
+    "featured": false,
+    "datePublished": "2026-07-15",
+    "genre": "Poetry",
+    "samplePoems": []
+  },
+  {
+    "id": "7-16-74-an-ode-to-rashida",
+    "title": "7.16.74: An Ode to Rashida",
+    "subtitle": "",
+    "year": 2026,
+    "isbn": "9798187509638",
+    "cover": "/covers/7-16-74-an-ode-to-rashida.jpg",
+    "pdf": "",
+    "themes": [
+      "Motherhood",
+      "Family",
+      "Legacy"
+    ],
+    "description": "A full-length poetic tribute to Rashida Knox and the legacy of a mother whose love shaped a life.",
+    "buyLinks": {
+      "amazon": "https://www.amazon.com/dp/B0H92Q6PM2",
+      "googleBooks": "https://play.google.com/store/books/details?id=MTv1EQAAQBAJ",
+      "bookshop": null,
+      "bn": null
+    },
+    "featured": false,
+    "datePublished": "2026-07-16",
+    "genre": "Poetry",
+    "samplePoems": []
+  }
+]
