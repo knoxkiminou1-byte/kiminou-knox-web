@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kiminou Knox Journal</title>
+    <link>https://www.kiminouknox.com/blog</link>
+    <description>Essays by Kiminou Knox on faith, identity, love, discipline, writing, and Black boy life.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 18 Nov 2026 03:23:47 GMT</lastBuildDate>
+    <atom:link href="https://www.kiminouknox.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Lie I Was Told About Discipline</title>
+      <link>https://www.kiminouknox.com/blog/the-lie-i-was-told-about-discipline</link>
+      <guid isPermaLink="true">https://www.kiminouknox.com/blog/the-lie-i-was-told-about-discipline</guid>
+      <description>Discipline is not about wanting to. Discipline is about doing it anyway when the return is not visible yet.</description>
+      <pubDate>Sat, 22 Mar 2025 00:00:00 GMT</pubDate>
+      <category>discipline</category>
+      <category>mindset</category>
+      <category>craft</category>
+      <category>athletics</category>
+    </item>
+    <item>
+      <title>On Love That Does Not Perform</title>
+      <link>https://www.kiminouknox.com/blog/on-love-that-doesnt-perform</link>
+      <guid isPermaLink="true">https://www.kiminouknox.com/blog/on-love-that-doesnt-perform</guid>
+      <description>I keep writing about love because I keep trying to understand it as practice, not performance.</description>
+      <pubDate>Fri, 14 Feb 2025 00:00:00 GMT</pubDate>
+      <category>love</category>
+      <category>relationships</category>
+      <category>identity</category>
+      <category>emotional honesty</category>
+    </item>
+    <item>
+      <title>Ten Books Before Twenty: Why I Could Not Stop</title>
+      <link>https://www.kiminouknox.com/blog/ten-books-before-twenty-why-i-couldnt-stop</link>
+      <guid isPermaLink="true">https://www.kiminouknox.com/blog/ten-books-before-twenty-why-i-couldnt-stop</guid>
+      <description>I reached ten published books before twenty. The real answer is that I could not stop.</description>
+      <pubDate>Tue, 14 Jan 2025 00:00:00 GMT</pubDate>
+      <category>books</category>
+      <category>writing life</category>
+      <category>creative process</category>
+      <category>publishing</category>
+    </item>
+    <item>
+      <title>What I Mean When I Write About Faith</title>
+      <link>https://www.kiminouknox.com/blog/what-i-mean-when-i-write-about-faith</link>
+      <guid isPermaLink="true">https://www.kiminouknox.com/blog/what-i-mean-when-i-write-about-faith</guid>
+      <description>Faith in my work is not decoration. It is the wound I keep returning to because it has not resolved.</description>
+      <pubDate>Sun, 01 Dec 2024 00:00:00 GMT</pubDate>
+      <category>faith</category>
+      <category>spirituality</category>
+      <category>Our Father</category>
+      <category>Spirit of Solomon</category>
+    </item>
+    <item>
+      <title>The Court and the Page Are the Same Discipline</title>
+      <link>https://www.kiminouknox.com/blog/the-court-and-the-page-are-the-same-discipline</link>
+      <guid isPermaLink="true">https://www.kiminouknox.com/blog/the-court-and-the-page-are-the-same-discipline</guid>
+      <description>People ask how I balance basketball and writing. I do not. They have never been separate.</description>
+      <pubDate>Tue, 05 Nov 2024 00:00:00 GMT</pubDate>
+      <category>basketball</category>
+      <category>writing</category>
+      <category>discipline</category>
+      <category>craft</category>
+    </item>
+    <item>
+      <title>What Black Boys Are Not Allowed to Feel</title>
+      <link>https://www.kiminouknox.com/blog/what-black-boys-are-not-allowed-to-feel</link>
+      <guid isPermaLink="true">https://www.kiminouknox.com/blog/what-black-boys-are-not-allowed-to-feel</guid>
+      <description>There is a performance tax placed on Black boys before they ever learn to speak. This is me refusing to keep paying it.</description>
+      <pubDate>Tue, 01 Oct 2024 00:00:00 GMT</pubDate>
+      <category>identity</category>
+      <category>Black boy</category>
+      <category>grief</category>
+      <category>writing</category>
+    </item>
+  </channel>
+</rss>
