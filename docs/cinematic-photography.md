@@ -1,0 +1,3 @@
+# Cinematic photography polish
+
+A24-inspired editorial treatment, not a reproduction of A24 branding. Uses existing approved imagery and retains image filenames, original pixels, metadata, alt text and downloads. Adds restrained hero color grade, a softer vignette, warmer gold typography, portrait framing, sports/photo gallery treatment, full book cover display, visible gallery controls for touch and keyboard navigation, and reduced-motion handling. No external images or services. Review the hero in ink/paper mode, author portrait crop, sports photos, gallery downloads, mobile and keyboard. CSS filters are visual presentation only; original assets stay unaltered.

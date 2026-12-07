@@ -131,3 +131,73 @@ body:has(#mobile-nav-menu) { overflow: hidden; }
   #root :is(a,button,input,select,textarea,[tabindex]):focus-visible { outline-color: Highlight; }
   #root [data-testid="hero-title"] span { color: CanvasText !important; }
 }
+
+/* Cinematic photography — original image files and approved artwork preserved. */
+#root [data-testid="hero-background"] {
+  filter: saturate(.85) contrast(1.06);
+  background-position: center 43%;
+}
+#root [data-testid="hero-section"]::after {
+  content: ""; position: absolute; inset: 0; z-index: 8; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 42%,transparent 36%,rgba(0,0,0,.24) 100%),
+    linear-gradient(180deg,rgba(0,0,0,.13),transparent 19%,transparent 70%,rgba(0,0,0,.4));
+}
+#root [data-testid="hero-title"] > span:nth-child(2) > span:not(.pointer-events-none) {
+  background-image: linear-gradient(170deg,#f5e6bf 4%,#e5c48c 48%,#cba066 90%);
+  filter: drop-shadow(0 4px 13px rgba(0,0,0,.65)) !important;
+}
+#root [data-testid="hero-title"] > span:nth-child(2) > span.pointer-events-none {
+  opacity: .24;
+}
+#root #portrait img[src*="/photos/kiminou-knox/"] {
+  object-position: center 32%;
+  filter: saturate(.92) contrast(1.035);
+}
+#root #portrait .relative:has(> img[src*="/photos/kiminou-knox/"]) {
+  border: 1px solid rgba(233,197,138,.20);
+  box-shadow: 0 20px 55px rgba(0,0,0,.23);
+}
+#root main figure:has(> img[src*="/photos/"]),
+#root main .group:has(> div > img[src*="/photos/"]):has(a[download]) {
+  border-color: rgba(225,194,140,.22);
+  box-shadow: 0 12px 30px rgba(0,0,0,.16);
+}
+#root main figure > img[src*="/photos/"] {
+  filter: saturate(.9) contrast(1.045);
+}
+#root main .group:has(a[download]) > div > img[src*="/photos/"] {
+  filter: saturate(.92) contrast(1.035);
+}
+#root main .group:has(a[download]) > div > img:is([src*="/books/"],[src*="/covers/"]) {
+  object-fit: contain;
+}
+#root main .group:has(a[download]) > div:has(> img) > div:has(a[download]) {
+  opacity: 1; padding: 14px;
+  background: linear-gradient(0deg,rgba(0,0,0,.86),rgba(0,0,0,.15) 64%,transparent);
+}
+#root main .group a[download] { min-height: 44px; }
+#root main .group:has(a[download]) > div:has(> p.truncate) > p.truncate {
+  white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.5;
+}
+@media (hover:hover) and (pointer:fine) {
+  #root main .group:has(a[download]) > div:has(> img) > div:has(a[download]) {
+    opacity: 0;
+  }
+  #root main .group:has(a[download]):is(:hover,:focus-within) > div:has(> img) > div:has(a[download]) {
+    opacity: 1;
+  }
+}
+@media(max-width:767px) {
+  #root [data-testid="hero-background"] {background-position:center 38%;}
+  #root #portrait .relative:has(> img[src*="/photos/kiminou-knox/"]) { min-height: min(440px,115vw); }
+}
+@media(prefers-reduced-motion:reduce) {
+  #root [data-testid="hero-background"] { transform:none !important; }
+  #root [data-testid="hero-title"] > span:nth-child(2) > span.pointer-events-none { display:none; }
+  #root main figure > img[src*="/photos/"] { transform:none !important; }
+}
+@media(forced-colors:active) {
+  #root [data-testid="hero-title"] > span:nth-child(2) > span:not(.pointer-events-none) {
+    background-image:none; color:CanvasText !important; filter:none !important;
+  }
+}
