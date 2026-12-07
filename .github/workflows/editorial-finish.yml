@@ -1,0 +1,41 @@
+name: Apply editorial stylesheet to static website
+on:
+  push:
+    branches:
+      - polish/editorial-finish-2026-12-06
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Link the stylesheet without changing existing markup or SEO
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          marker = '<link rel="stylesheet" href="/assets/editorial-finish-v1.css">'
+          count = 0
+          for p in Path('.').rglob('*.html'):
+              if any(part in ('.git','.github','lab','reader-room') for part in p.parts): continue
+              text = p.read_text(encoding='utf-8')
+              if 'id="root"' not in text or '/assets/index-' not in text: continue
+              if marker in text: continue
+              assert re.search(r'</head>',text,re.I), str(p)
+              changed = re.sub(r'</head>',lambda m: marker+'\n'+m.group(0),text,count=1,flags=re.I)
+              assert changed.replace(marker+'\n','',1)==text
+              p.write_text(changed,encoding='utf-8')
+              count += 1
+          print('Updated',count,'HTML routes')
+          assert count >= 40, count
+          PY
+      - name: Commit static route updates on the feature branch only
+        run: |
+          git config user.name "Website maintenance"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.html'
+          git diff --cached --quiet && exit 0
+          git commit -m "Apply editorial finish stylesheet to all rendered website routes"
+          git push origin HEAD:refs/heads/polish/editorial-finish-2026-12-06
