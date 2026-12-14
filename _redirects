@@ -34,5 +34,10 @@
 /books/black-boy-poems /books/poems-black-boy 301
 /books/black-boy-poems/ /books/poems-black-boy 301
 
+/work / 301
+/work/ / 301
+/work.html / 301
+/work/index.html / 301
+
 # SPA fallback (mirrors the vercel.json rewrite; static files and prerendered routes take precedence)
 /* /index.html 200
